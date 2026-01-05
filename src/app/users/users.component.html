@@ -1,0 +1,9 @@
+<button (click)="openDeleteModal(user.id)">
+ Delete user
+</button><app-delete-confirm-modal
+ [isOpen]="showDeleteModal"
+ title="Delete user"
+ message="Are you sure you want to delet this user."
+ (confirm)="deleteUser()"
+ (cancel)="closeModal()"
+></app-delete-confirm-modal>
